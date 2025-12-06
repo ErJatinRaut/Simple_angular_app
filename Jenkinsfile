@@ -8,6 +8,8 @@ pipeline {
         IMAGE_NAME = "simple-angular-app"
         CONTAINER_NAME = "simple-angular-app"
         DOCKER_REGISTRY = "mgadhiyaai"
+        DOCKER_USERNAME = "mgadhiyaai"
+        DOCKER_PASSWORD = "dckr_pat_hBIMp8jDh3zdjza1qGSzflRN2F0"
         HOST_PORT = "80"
         CONTAINER_PORT = "80"
         DOCKERFILENAME = "Dockerfile"
@@ -29,7 +31,7 @@ pipeline {
                     def imageTag = "${DOCKER_REGISTRY}/${IMAGE_NAME}:${GIT_HASH}"
                     
                     sh """
-                        docker login --username mgadhiyaai -p dckr_pat_hBIMp8jDh3zdjza1qGSzflRN2F0
+                        docker login --username ${DOCKER_USERNAME} -p ${DOCKER_PASSWORD}
                         docker build -f ${DOCKERFILENAME} -t ${imageTag} .
                         docker push ${imageTag}
                     """
