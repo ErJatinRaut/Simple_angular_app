@@ -2,14 +2,14 @@ pipeline {
     agent any
     
     environment {
-        // GITURL = "https://github.com/evisiondevops/simple-angular-app.git"
+        // GITURL = "https://github.com/ErJatinRaut/Simple_angular_app.git"
         // GITBRANCH = "main"
-        // GITCREDENTIALS_ID = "evisiondevops"
+        // GITCREDENTIALS_ID = "ErJatinRaut"
         IMAGE_NAME = "simple-angular-app"
         CONTAINER_NAME = "simple-angular-app"
-        DOCKER_REGISTRY = "mgadhiyaai"
-        DOCKER_USERNAME = "mgadhiyaai"
-        DOCKER_PASSWORD = "dckr_pat_hBIMp8jDh3zdjza1qGSzflRN2F0"
+        DOCKER_REGISTRY = "jatinraut"
+        DOCKER_USERNAME = "jatinraut"
+        DOCKER_PASSWORD = "dckr_pat_31prTMkDHny2zBwscGcoZ0lFbk8"
         HOST_PORT = "80"
         CONTAINER_PORT = "80"
         DOCKERFILENAME = "Dockerfile"
